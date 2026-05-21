@@ -183,12 +183,50 @@ function PersonalMainBody({ screenWidth }: { screenWidth: number }) {
               </RowLayout>
             </Container>
           </ResumeEntry>
-          <ResumeEntry title="Fitness" dates="" screenWidth={screenWidth}>
+          <ResumeEntry title="Fitness (Running, Gym)" dates="" screenWidth={screenWidth}>
             <p className="justify">
-              In my spare time, I do try to maintain a regular exercise routine depending on my schedule. Generally I
-              run or go to the gym, but I do cycle and swim occasionally as well. I do play racket sports like badminton
-              and table tennis recreationally, but I am generally not as skilled in these sports. I am always open to
-              learning new sports, especially if they are individual/pair sports.
+              I maintain a regular exercise routine depending on my schedule, usually involving running or go to the
+              gym. However, I do cycle, swim, and play racket sports like badminton and table tennis recreationally. I
+              am always open to learning new sports, especially if they are individual/pair sports.
+            </p>
+            <p className="justify">
+              I have been running regularly (3 times a week) since December 2025. I enjoy running as a way to get some
+              fresh air, explore new places, and burn some calories along the way! I am regularly participating in a run
+              club on Wednesdays, and am open to joining others on their runs too. Here are my personal records (PRs)
+              for running:
+            </p>
+            <Container
+              style={{
+                textAlign: 'center',
+                borderRadius: '1em',
+                border: '1px dashed',
+                marginTop: '1em',
+              }}
+            >
+              <RowLayout screenWidth={screenWidth}>
+                <Col style={{ padding: '0.5em 0' }}>
+                  <strong>2.4km</strong>:<br />
+                  <span className="big">10:57 (4:34/km)</span>
+                </Col>
+                <Col style={{ padding: '0.5em 0' }}>
+                  <strong>5km</strong>:<br />
+                  <span className="big">24:49 (4:58/km)</span>
+                </Col>
+                <Col style={{ padding: '0.5em 0' }}>
+                  <strong>4x4</strong>:<br />
+                  <span className="big">54:18 (5:26/km)</span>
+                </Col>
+                <Col style={{ padding: '0.5em 0' }}>
+                  <strong>Longest distance</strong>:<br />
+                  <span className="big">17km (for now)</span>
+                </Col>
+              </RowLayout>
+            </Container>
+            <p className="justify">
+              Outside of running, I also go to the gym 3 times a week since February 2025, with focus on full-body
+              workouts (integrating push, pull, and legs into 1 workout session). I typically do 7 exercises, which can
+              be around 45-70min long depending on free time and my workout intensity. While I do not keep track of my
+              PRs or 1 rep maxes here, I have benched 100kg for a 1 rep max in the past.
             </p>
           </ResumeEntry>
           <ResumeEntry title="Video games" dates="" screenWidth={screenWidth}>
