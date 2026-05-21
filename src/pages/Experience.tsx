@@ -108,7 +108,7 @@ function ExperienceMainBody({ screenWidth }: { screenWidth: number }) {
         <ResumeList>
           <ResumeEntry
             title="Bitopia Technology Pte Ltd"
-            subtitle="Software Developer/Engineer (Internship)"
+            subtitle="Software Engineer/Developer Intern"
             dates="May 2025 &ndash; Aug 2025"
             screenWidth={screenWidth}
           >
@@ -205,6 +205,15 @@ function ExperienceMainBody({ screenWidth }: { screenWidth: number }) {
                 <li>
                   Planned, designed and developed a full-stack AI-powered web application prototype in React and Django
                   frameworks from the ground up used by traders within the company.
+                </li>
+                <li>
+                  Drafted a Business Requirements Document (BRD) from scratch for the web application, capturing project
+                  scope, deliverables, workflows for traders and long-term business costs, aligning technical design
+                  with business impact.
+                </li>
+                <li>
+                  Partnered with traders through multiple product demonstrations throughout the 5-week development
+                  process, gathering feedback on usability and requirements to refine the product roadmap.
                 </li>
                 <li>
                   Acquired considerable expertise in full-stack application development, particularly in generative

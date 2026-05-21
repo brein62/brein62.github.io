@@ -1,6 +1,7 @@
 import { faBars, faXmark } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useEffect, useState } from 'react';
+import { Button } from 'react-bootstrap';
 
 export default function Navigation({ selectedPage, screenWidth }: { selectedPage: string; screenWidth: number }) {
   const pages = [
@@ -27,7 +28,11 @@ export default function Navigation({ selectedPage, screenWidth }: { selectedPage
     {
       title: 'Personal',
       href: '/#personal',
-    }, // Add Resume PDF link here once I find it >:3
+    },
+    {
+      title: 'Resume',
+      href: '/documents/BrendanKoh-Resume-Aug2025.pdf',
+    },
   ];
 
   const [activated, setActivated] = useState(false);
@@ -80,14 +85,34 @@ export default function Navigation({ selectedPage, screenWidth }: { selectedPage
   );
 }
 
-function NavigationLinks({ selectedPage, pages }: { selectedPage: string; pages: { title: string; href: string }[] }) {
+function NavigationLinks({
+  selectedPage,
+  pages,
+}: {
+  selectedPage: string;
+  pages: { title: string; href: string; newTab?: boolean }[];
+}) {
   return (
-    <ul className="d-flex flex-row justify-content-center gap-3 p-0 m-0">
+    <ul className="d-flex flex-row align-items-center justify-content-center gap-3 p-0 m-0">
       {pages.map(page => (
         <li key={page.title}>
-          <a className={selectedPage === page.title ? 'nav-selected' : 'nav-unselected'} href={page.href}>
-            {page.title}
-          </a>
+          {page.title === 'Resume' ? (
+            <Button>
+              <a
+                target="_blank"
+                className="nav-unselected"
+                style={{ backgroundColor: 'inherit', color: 'inherit', cursor: 'inherit' }}
+                rel="noopener noreferrer"
+                href={page.href}
+              >
+                {page.title}
+              </a>
+            </Button>
+          ) : (
+            <a className={selectedPage === page.title ? 'nav-selected' : 'nav-unselected'} href={page.href}>
+              {page.title}
+            </a>
+          )}
         </li>
       ))}
     </ul>
@@ -105,7 +130,12 @@ function NavigationMobileLinks({
     <ul className="d-flex flex-column justify-content-center p-0 m-0 nav-mobile-links">
       {pages.map(page => (
         <li key={page.title} className="px-4 py-2 d-flex align-items-center nav-mobile-link">
-          <a className={selectedPage === page.title ? 'nav-selected' : 'nav-unselected'} href={page.href}>
+          <a
+            target={page.title === 'Resume' ? '_blank' : '_self'}
+            rel={page.title === 'Resume' ? 'noopener noreferrer' : undefined}
+            className={selectedPage === page.title ? 'nav-selected' : 'nav-unselected'}
+            href={page.href}
+          >
             {page.title}
           </a>
         </li>
