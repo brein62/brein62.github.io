@@ -490,10 +490,10 @@ export default function UniGradesTab() {
               <Tab.Pane eventKey="Y4S2">
                 <TotalUnits units={6} />
                 <GradeTable>
-                  <GradeEntry course="CS4248 Natural Language Processing" grade="">
+                  <GradeEntry course="CS4248 Natural Language Processing" grade="A-">
                     <UnitsBadge />
                   </GradeEntry>
-                  <GradeEntry course="GEN2050X Teach SG" grade="">
+                  <GradeEntry course="GEN2050X Teach SG" grade="A+">
                     <UnitsBadge units={2} />
                     <div style={{ marginLeft: '0.3em' }}>
                       <small className="text-muted" style={{ fontSize: '0.8rem' }}>

@@ -4,6 +4,8 @@ import { useState, useEffect } from 'react';
  * A custom React hook that returns the window width through the window.innerWidth method
  * that changes on resize. Taken from one of my projects (// TODO: Study) from the URL:
  * https://github.com/orbital-2023-team-5450/todo-study/blob/main/src/hooks/useWindowParams.ts
+ * @param getWidth Whether to return the current window width from the window.innerWidth method.
+ * @param getHeight Whether to return the current window height from the window.innerHeight method.
  * @returns The window width using the window.innerWidth method (as measured on resize).
  */
 export const useWindowParams = (getWidth: boolean = true, getHeight: boolean = false) => {

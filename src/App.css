@@ -133,7 +133,9 @@ nav {
 #navbarSupportedContent {
   max-height: 0;
   overflow: hidden;
-  transition: max-height 0.3s ease, opacity 0.3s ease;
+  transition:
+    max-height 0.3s ease,
+    opacity 0.3s ease;
   visibility: hidden;
   opacity: 0;
 }
@@ -349,4 +351,13 @@ details ul {
   max-height: 0;
   overflow: hidden;
   transition: max-height 1s ease-in-out;
+}
+
+a.row-entry {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.row-entry:hover {
+  opacity: 75%;
 }

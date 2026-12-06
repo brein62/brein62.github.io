@@ -31,12 +31,13 @@ function ExperienceMainBody({ screenWidth }: { screenWidth: number }) {
     <article>
       <PageSection title="About Me">
         <p className="big justify lastp">
-          I am a Year 4 student currently pursuing a Bachelor of Computing (Computer Science) at the School of
-          Computing, National University of Singapore. I have had years of experience programming as a hobby, and I
-          pursued Computing as a subject during my Junior College days. In my free time, I not only code, but also solve
-          Rubik's cubes, casually run, gym, as well as play puzzle or rhythm games. I also enjoy community service and
-          volunteering and am always willing to help my peers and those in need. I am always welcome to learn new
-          hobbies or help others with my area of expertise!
+          I am a <em>backend software engineer</em> with experience building distributed systems, backend services, and
+          AI-powered applications in languages like Go and Java. I am a recent Computer Science graduate at the School
+          of Computing, National University of Singapore, with a Minor in Economics. I have had years of experience
+          programming as a hobby, and I pursued Computing as a subject during my Junior College days. In my free time, I
+          not only code, but also solve Rubik's cubes, casually run, gym, as well as play puzzle or rhythm games. I also
+          enjoy community service and volunteering and am always willing to help my peers and those in need. I am always
+          welcome to learn new hobbies or help others with my area of expertise!
         </p>
       </PageSection>
       <MainPageDivider />
@@ -44,17 +45,17 @@ function ExperienceMainBody({ screenWidth }: { screenWidth: number }) {
         <ResumeList>
           <ResumeEntry
             title="National University of Singapore"
-            dates="Aug 2022 &ndash; Present"
-            subtitle="Bachelor of Computing (Computer Science)"
+            dates="Aug 2022 &ndash; Jul 2026"
+            subtitle="Bachelor of Computing (Computer Science), Honours (Distinction)"
             screenWidth={screenWidth}
           >
             <ul>
               <li>Minor in Economics</li>
               <li>
-                <strong>GPA: </strong>4.88/5 (as of Dec 2025)
+                <strong>GPA: </strong>4.88/5
               </li>
               <li>
-                <strong>Expected Graduation Year: </strong>2026
+                <strong>Graduation Year: </strong>2026
               </li>
             </ul>
             <Accordion defaultActiveKey="coursework">

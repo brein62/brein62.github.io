@@ -32,6 +32,17 @@ function Age() {
 }
 
 /**
+ * Row entry with link.
+ */
+function RowEntryLink({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <a href={href} className="row-entry" target="_blank">
+      {children}
+    </a>
+  );
+}
+
+/**
  * Returns the main body of the Personal page, given the following props:
  *
  * - screenWidth: The screen width of the main body of the Personal page to be displayed.
@@ -205,20 +216,33 @@ function PersonalMainBody({ screenWidth }: { screenWidth: number }) {
             >
               <RowLayout screenWidth={screenWidth}>
                 <Col style={{ padding: '0.5em 0' }}>
-                  <strong>2.4km</strong>:<br />
-                  <span className="big">10:57 (4:34/km)</span>
+                  {/* todo: update this */}
+                  <RowEntryLink href="https://www.strava.com/activities/18141165164">
+                    <strong>2.4km</strong>:<br />
+                    <span className="big">10:57 (4:34/km)</span>
+                  </RowEntryLink>
                 </Col>
                 <Col style={{ padding: '0.5em 0' }}>
-                  <strong>5km</strong>:<br />
-                  <span className="big">24:49 (4:58/km)</span>
+                  <RowEntryLink href="https://www.strava.com/activities/18528310684">
+                    <strong>5km</strong>:<br />
+                    <span className="big">24:49 (4:58/km)</span>
+                  </RowEntryLink>
                 </Col>
                 <Col style={{ padding: '0.5em 0' }}>
-                  <strong>4x4</strong>:<br />
-                  <span className="big">54:18 (5:26/km)</span>
+                  <RowEntryLink href="https://www.strava.com/activities/18567942446">
+                    <strong>10km</strong>:<br />
+                    <span className="big">54:18 (5:26/km)</span>
+                  </RowEntryLink>
+                </Col>
+                <Col style={{ padding: '0.5em 0' }}>
+                  <RowEntryLink href="https://www.strava.com/activities/18714685282">
+                    <strong>Half Marathon</strong>:<br />
+                    <span className="big">2:21:33 (6:43/km)</span>
+                  </RowEntryLink>
                 </Col>
                 <Col style={{ padding: '0.5em 0' }}>
                   <strong>Longest distance</strong>:<br />
-                  <span className="big">17km (for now)</span>
+                  <span className="big">21.1km (for now)</span>
                 </Col>
               </RowLayout>
             </Container>
