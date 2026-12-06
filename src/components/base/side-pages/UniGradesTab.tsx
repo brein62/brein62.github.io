@@ -205,7 +205,7 @@ function TotalUnits({ units }: { units: number }) {
 export default function UniGradesTab() {
   return (
     <div style={{ border: '1px dashed', borderRadius: '10px', padding: '0.5em' }}>
-      <Tab.Container id="left-tabs-example" defaultActiveKey="Y4S1">
+      <Tab.Container id="left-tabs-example" defaultActiveKey="Y4S2">
         <Row>
           <Col sm={3}>
             <Nav variant="pills" className="flex-column uni-grades-nav">
@@ -261,7 +261,7 @@ export default function UniGradesTab() {
               <hr />
               <Nav.Item>
                 <Nav.Link eventKey="Y4S2">
-                  <span title="Year 4 Semester 2 (Academic Year 2025/26)">(Future) Y4S2 (Jan &ndash; May 2026)</span>
+                  <span title="Year 4 Semester 2 (Academic Year 2025/26)">Y4S2 (Jan &ndash; May 2026)</span>
                 </Nav.Link>
               </Nav.Item>
             </Nav>
@@ -447,35 +447,41 @@ export default function UniGradesTab() {
               <Tab.Pane eventKey="Y3ST">
                 <TotalUnits units={6} />
                 <GradeTable>
-                  <GradeEntry course="CP3200 Internship" grade="">
+                  <GradeEntry course="CP3200 Internship" grade="CS">
                     <UnitsBadge units={6} />
-                    {/*<CsCuBadge />*/}
+                    <CsCuBadge />
                   </GradeEntry>
                 </GradeTable>
               </Tab.Pane>
               <Tab.Pane eventKey="Y4S1">
                 <TotalUnits units={22} />
+                <p>
+                  <strong>Award: </strong>
+                  <span style={{ fontWeight: 600 }}>
+                    <a href="/#awards#academic-achievements">Dean's List, AY2025/2026 Semester 1</a>
+                  </span>
+                </p>
                 <GradeTable>
-                  <GradeEntry course="CS4243 Computer Vision and Pattern Recognition" grade="">
+                  <GradeEntry course="CS4243 Computer Vision and Pattern Recognition" grade="A">
                     <UnitsBadge />
                   </GradeEntry>
-                  <GradeEntry course="CS4218 Software Testing" grade="">
+                  <GradeEntry course="CS4218 Software Testing" grade="A+">
                     <UnitsBadge />
                   </GradeEntry>
-                  <GradeEntry course="CS3223 Database Systems Implementation" grade="">
+                  <GradeEntry course="CS3223 Database Systems Implementation" grade="A">
                     <UnitsBadge />
                   </GradeEntry>
-                  <GradeEntry course="EC3303 Econometrics I" grade="">
+                  <GradeEntry course="EC3303 Econometrics I" grade="A+">
                     <UnitsBadge />
                   </GradeEntry>
-                  <GradeEntry course="GEC1015 Public Health in Action" grade="">
+                  <GradeEntry course="GEC1015 Public Health in Action" grade="A+">
                     <UnitsBadge />
                   </GradeEntry>
-                  <GradeEntry course="GEN2050X Teach SG" grade="">
+                  <GradeEntry course="GEN2050X Teach SG" grade="IP">
                     <UnitsBadge units={2} />
                     <div style={{ marginLeft: '0.3em' }}>
                       <small className="text-muted" style={{ fontSize: '0.8rem' }}>
-                        2-semester module, taken over Y4S1 and Y4S2.
+                        2-semester module, taken over Y4S1 and Y4S2. IP grade (in progress) as of end Y4S1.
                       </small>
                     </div>
                   </GradeEntry>
